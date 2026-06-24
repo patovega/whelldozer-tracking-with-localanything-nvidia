@@ -1,0 +1,35 @@
+# --- Entorno virtual ---
+venv/
+.venv/
+env/
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.ipynb_checkpoints/
+
+# --- Pesos de modelos (NO versionar: ~8 GB) ---
+models/
+*.pt
+*.pth
+*.safetensors
+*.onnx
+
+# --- Salidas generadas ---
+output/
+
+# --- Archivos temporales / de prueba ---
+scratch*
+*.tmp
+
+# --- Videos de entrada (descomentar si no querés versionarlos) ---
+# videos/
+# *.mp4
+
+# --- IDE / SO ---
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

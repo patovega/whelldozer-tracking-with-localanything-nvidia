@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(./venv/Scripts/python.exe -c ' *)",
+      "Bash(cat \"C:\\\\Users\\\\Usuario\\\\AppData\\\\Local\\\\Temp\\\\claude\\\\c--Users-Usuario-Documents-opencv-whelldozer\\\\180cafed-99ea-424c-ac10-c46e7c31c370\\\\tasks\\\\bzi956g2i.output\")",
+      "Bash(du -sh models)",
+      "Bash(ls -la models/LocateAnything-3B/*.safetensors)",
+      "Bash(./venv/Scripts/python.exe -c \"import transformers; print\\('transformers', transformers.__version__\\)\")"
+    ]
+  }
+}

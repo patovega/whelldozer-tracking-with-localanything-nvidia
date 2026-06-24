@@ -1,0 +1,38 @@
+# =====================================================================
+# wheeldozer - dependencias
+# =====================================================================
+#
+# IMPORTANTE: PyTorch debe instalarse con el indice de CUDA correcto.
+# Estas GPUs Blackwell (ej. RTX 5060 Ti, sm_120) requieren cu128.
+# Instalar torch/torchvision ANTES que el resto, asi:
+#
+#   pip install torch torchvision --index-url https://download.pytorch.org/whl/cu128
+#
+# y luego el resto con:
+#
+#   pip install -r requirements.txt
+#
+# (Si la red corporativa rechaza el certificado SSL, agregar:
+#   --trusted-host pypi.org --trusted-host files.pythonhosted.org
+#   --trusted-host download.pytorch.org)
+# ---------------------------------------------------------------------
+
+# --- PyTorch (instalar con el index cu128, ver nota de arriba) ---
+torch==2.11.0+cu128
+torchvision==0.26.0+cu128
+
+# --- Modelo LocateAnything-3B (VLM de NVIDIA) ---
+transformers==4.57.1
+accelerate==1.14.0
+peft==0.19.1
+safetensors==0.8.0
+tokenizers==0.22.2
+protobuf==7.35.1
+sentencepiece==0.2.1
+decord==0.6.0
+lmdb==2.2.1
+
+# --- Vision / video (CSRT viene en opencv-contrib, NO en opencv-python) ---
+opencv-contrib-python==4.13.0.92
+pillow==12.2.0
+numpy==2.5.0
